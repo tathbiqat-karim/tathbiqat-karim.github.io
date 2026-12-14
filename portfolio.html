@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karim Ahmed — Android Developer | تطبيقات كريم</title>
+<meta name="description" content="Karim Ahmed, Android developer in Egypt. Three native Android apps built and shipped end to end: a Quran and prayer-times app, a football fixtures and satellite-frequency app, and a dish-alignment tool with no internet permission.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="assets/icons/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  /* portfolio-only additions; everything else comes from the site stylesheet */
+  .pf-kicker{display:inline-block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:.7rem}
+  .pf-hero{padding:clamp(2.2rem,5vw,3.8rem) 0 1rem}
+  .pf-hero h1{font-size:clamp(1.75rem,4.1vw,2.55rem);letter-spacing:-.7px;max-width:26ch}
+  .pf-hero .pf-sub{margin-top:1.1rem;color:var(--muted);font-size:clamp(1rem,2.2vw,1.14rem);max-width:44rem;line-height:1.75}
+  .pf-hero .pf-meta{margin-top:1.3rem;display:flex;flex-wrap:wrap;gap:.45rem}
+  .pf-app{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,3.4vw,2.8rem);align-items:start;padding:clamp(1.4rem,3vw,2rem);border:1px solid var(--line);border-radius:22px;background:linear-gradient(170deg,var(--card2),var(--card));box-shadow:var(--shadow)}
+  .pf-app + .pf-app{margin-top:1.2rem}
+  .pf-app__head{display:flex;gap:.9rem;align-items:center;margin-bottom:1rem}
+  .pf-app__head img{width:56px;height:56px;border-radius:15px;flex:none}
+  .pf-app__head h2{font-size:clamp(1.2rem,3vw,1.5rem)}
+  .pf-app__head p{color:var(--muted);font-size:.9rem;margin-top:.15rem}
+  .pf-lede{color:#CFDAE4;font-size:1.02rem;line-height:1.8}
+  .pf-hard{margin-top:1.1rem;border-inline-start:3px solid var(--brand);padding-inline-start:1rem}
+  .pf-hard b{display:block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:.35rem;font-weight:800}
+  .pf-hard p{color:#CFDAE4;font-size:.97rem;line-height:1.8}
+  .pf-proof{margin-top:1rem;font-size:.92rem;color:var(--muted);line-height:1.7}
+  .pf-proof b{color:var(--txt);font-weight:700}
+  .pf-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}
+  .pf-shots{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+  .pf-shots .shot{flex:none;padding:8px}
+  .pf-shots .shot figcaption{font-size:.82rem;color:var(--muted);text-align:center;margin-top:.45rem}
+  .pf-icon{display:grid;place-items:center;align-content:center;min-height:240px;border-radius:22px;border:1px dashed rgba(255,255,255,.13);background:rgba(255,255,255,.02);padding:1.4rem;text-align:center;gap:.7rem}
+  .pf-icon img{width:96px;height:96px;opacity:.9}
+  .pf-icon span{color:var(--muted);font-size:.85rem;line-height:1.6}
+  .pf-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;padding:1.2rem;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.02)}
+  .pf-facts b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+  .pf-facts span{display:block;color:var(--muted);font-size:.86rem;line-height:1.6;margin-top:.2rem}
+  @media (max-width:900px){.pf-app{grid-template-columns:1fr}.pf-shots{order:-1}}
+  @media print{body{background:#fff;color:#111}.hdr,.ftr,.band{display:none}.pf-app{border-color:#ddd;box-shadow:none;background:#fff;break-inside:avoid}.pf-lede,.pf-hard p,.pf-proof{color:#222}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="index.html">
+      <img src="assets/icons/mark.svg" alt="" width="34" height="34">
+      <span class="brand__txt">تطبيقات كريم</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a href="#skills">How it's built</a>
+      <a href="#contact">Contact</a>
+      <a href="index.html" lang="ar" dir="rtl">العربية</a>
+    </nav>
+    <button class="navbtn" id="navbtn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="pf-hero">
+    <div class="wrap">
+      <span class="pf-kicker">Android developer · Egypt · open to remote work</span>
+      <h1>I build native Android apps end to end, in Arabic, that work offline.</h1>
+      <p class="pf-sub">Three apps: a prayer-times and full-Quran app, a football fixtures and satellite-frequency app, and a dish-alignment tool that declares no internet permission at all. I design them, build them, sign them and publish them from my own site. No cross-platform framework, no backend, no analytics.</p>
+      <div class="pf-meta">
+        <span class="tag">Java on the Android SDK</span>
+        <span class="tag">Arabic RTL first</span>
+        <span class="tag">Offline-first</span>
+        <span class="tag">Signed APKs, self-published</span>
+      </div>
+      <div class="pf-actions">
+        <a class="btn btn--primary" href="#apps">See the apps</a>
+        <a class="btn btn--ghost" href="downloads/azbat-tabak.apk" download>Download a 526 KB APK</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="pf-facts">
+        <div><b>3</b><span>Android apps designed and built by me</span></div>
+        <div><b>604</b><span>mushaf pages rendered from a bundled font</span></div>
+        <div><b>26</b><span>satellites whose look angles the app computes on the phone</span></div>
+        <div><b>0</b><span>servers, accounts or analytics in any of them</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="apps">
+    <div class="wrap">
+      <div class="sec__head">
+        <div>
+          <h2>The three apps</h2>
+          <p>What each one does, the part that was actually hard, and what it proves.</p>
+        </div>
+      </div>
+
+      <!-- 1 -->
+      <article class="pf-app">
+        <div>
+          <div class="pf-app__head">
+            <img src="assets/icons/rafiq-almuslim.png" alt="" width="56" height="56">
+            <div>
+              <h2>رفيق المسلم — Rafiq al-Muslim</h2>
+              <p>Prayer times and the full Quran · released, v1.38 · 62.6 MB · <span class="mono">eg.adhan.quran</span></p>
+            </div>
+          </div>
+          <p class="pf-lede">Prayer times, qibla and a complete Quran in one app: a 604-page mushaf with tafsir, i'rab and word meanings, 262 reciters, 38 adhan recordings, a home-screen widget, and adhan that still fires when the app is closed.</p>
+          <div class="pf-hard">
+            <b>The hard part</b>
+            <p>The mushaf is not a list of verses, it is a page renderer: 604 pages of Uthmani text laid out in the King Fahd Complex font, paged like the printed copy, with the ayah being recited highlighted as the audio plays and the page turning on its own. Around that sits what no screenshot shows: exact alarms and a foreground service so the adhan fires from a closed app, a boot receiver that rebuilds the schedule after a restart, a <span class="mono">RemoteViews</span> widget that redraws the next prayer, and tens of megabytes of bundled fonts and audio that has to install over the previous version without touching the user's bookmarks.</p>
+          </div>
+          <p class="pf-proof"><b>What it proves:</b> rendering a large bundled corpus on a phone, Android background execution (foreground services, exact alarms, boot receivers, app widgets), and audio state kept in step with the UI.</p>
+          <div class="pf-actions">
+            <a class="btn btn--ghost btn--sm" href="apps/rafiq-almuslim.html">App page (Arabic)</a>
+            <a class="btn btn--primary btn--sm" href="downloads/rafiq-almuslim-1.38.apk" download>Download APK</a>
+          </div>
+          <p class="pf-proof mono" style="margin-top:.7rem">md5 b1001fb0b58001e8ea0f03230567dd40</p>
+        </div>
+        <div class="pf-shots">
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/rafiq-almuslim-1.png" alt="Prayer times screen with the countdown to the next prayer" loading="lazy"></div>
+            <figcaption>Prayer times and countdown</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/rafiq-almuslim-2.png" alt="Mushaf page with reciter controls" loading="lazy"></div>
+            <figcaption>Mushaf, page 2 of 604</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="pf-app">
+        <div>
+          <div class="pf-app__head">
+            <img src="assets/icons/azbat-tabak.png" alt="" width="56" height="56">
+            <div>
+              <h2>اظبط طبقك بإيدك — Azbat Tabak</h2>
+              <p>Satellite dish alignment · released, v1.0 · 526 KB · <span class="mono">com.karim.satfinder</span></p>
+            </div>
+          </div>
+          <p class="pf-lede">Points a satellite dish without a technician: azimuth, elevation and LNB skew for 26 satellites, then a camera overlay that says which way to turn and by how many degrees.</p>
+          <div class="pf-hard">
+            <b>The hard part</b>
+            <p>Look-angle geometry done on the phone. From the GPS fix and a chosen satellite it computes azimuth, elevation, LNB skew and the slant distance to the bird (Nilesat 201 at 7°W came out at 38,117 km from a GPS fix in Egypt), draws the target as a ring over the camera preview, and turns the compass error into plain instructions: turn right 12°, tilt up 4°. A second screen plots the satellite's line of sight on the camera so a building in the way is visible before anyone climbs a ladder. There is a millimetre calculator for two or three LNBs on one dish. The manifest asks for location and camera, and declares no <span class="mono">INTERNET</span> permission at all: the whole app is 526 KB and cannot phone home.</p>
+          </div>
+          <p class="pf-proof"><b>What it proves:</b> camera2 and sensor work, real-time feedback over a live preview, on-device maths, and a hard constraint (zero network) held from the manifest to the last screen.</p>
+          <div class="pf-actions">
+            <a class="btn btn--ghost btn--sm" href="apps/azbat-tabak.html">App page (Arabic)</a>
+            <a class="btn btn--primary btn--sm" href="downloads/azbat-tabak.apk" download>Download APK</a>
+          </div>
+          <p class="pf-proof mono" style="margin-top:.7rem">md5 37af65b4186abf754a66724e943e8d84</p>
+        </div>
+        <div class="pf-shots">
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/azbat-tabak-1.png" alt="Camera guidance screen with azimuth, elevation and skew for Nilesat" loading="lazy"></div>
+            <figcaption>Camera guidance, live angles</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/azbat-tabak-2.png" alt="List of 26 satellites with elevation from the current location" loading="lazy"></div>
+            <figcaption>26 satellites, angles from here</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="pf-app">
+        <div>
+          <div class="pf-app__head">
+            <img src="assets/icons/karimsat.svg" alt="" width="56" height="56">
+            <div>
+              <h2>كريم سات — Karim Sat</h2>
+              <p>Football fixtures and satellite frequencies · built, no public APK yet</p>
+            </div>
+          </div>
+          <p class="pf-lede">Fixtures, broadcasters and satellite frequencies in one app: every match from yesterday to the day after tomorrow with its channel and commentator, live scores, and a searchable table of 66 satellites and about 4,000 channels.</p>
+          <div class="pf-hard">
+            <b>The hard part</b>
+            <p>The data belongs to someone else. Fixtures and live scores are read from FilGoal; when that source fails the app switches to ESPN on its own, and when both fail it says it could not load the scores instead of showing an empty day. A channel or commentator that is not known yet is printed as «not announced» rather than guessed. Scores refresh every three minutes while the screen is open, and the frequency table ships inside the app with a last-updated date under each satellite.</p>
+          </div>
+          <p class="pf-proof"><b>What it proves:</b> working with a source you do not control — parsing, automatic fallback, and refusing to invent data when the source is missing. The public build is not out yet; the only build so far is a debug build.</p>
+          <div class="pf-actions">
+            <a class="btn btn--ghost btn--sm" href="apps/karimsat.html">App page (Arabic)</a>
+          </div>
+        </div>
+        <div class="pf-shots" style="grid-template-columns:1fr">
+          <div class="pf-icon">
+            <img src="assets/icons/karimsat.svg" alt="">
+            <span><b style="color:var(--txt);font-weight:700">No screenshots published yet.</b><br>The four screens: matches, match details, satellites and frequencies, goal highlights.</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="sec" id="skills">
+    <div class="wrap">
+      <div class="sec__head">
+        <div>
+          <h2>How it's built</h2>
+          <p>The choices are the same in all three apps.</p>
+        </div>
+      </div>
+      <ul class="feat">
+        <li>
+          <b>Java against the Android SDK</b>
+          <p>Both released APKs are a single <span class="mono">classes.dex</span> with no Kotlin runtime, no AndroidX and no third-party libraries. No Flutter, no React Native.</p>
+        </li>
+        <li>
+          <b>Arabic first, not translated later</b>
+          <p>Right-to-left layouts, Arabic numerals, and bundled fonts throughout, including the Uthmanic Hafs mushaf font.</p>
+        </li>
+        <li>
+          <b>Offline-first by default</b>
+          <p>Prayer times are computed on the device from the GPS fix. The mushaf, tafsir, i'rab, word meanings, adhan recordings and recitation audio are packed into the APK. No server, no account, no sync.</p>
+        </li>
+        <li>
+          <b>Platform, not just screens</b>
+          <p>Foreground services, exact alarms, boot receivers, app widgets, notification channels, and a battery-optimization exemption so a prayer alarm is not killed in the background.</p>
+        </li>
+        <li>
+          <b>Camera and sensors</b>
+          <p>camera2 preview with a compass overlay and sensor-driven guidance that stays readable while the phone moves.</p>
+        </li>
+        <li>
+          <b>Release engineering</b>
+          <p>I sign the APK, verify the version and MD5 inside the file before publishing, put the size and checksum next to every download, and keep updates installing over the previous version with user data intact.</p>
+        </li>
+      </ul>
+      <div class="note">
+        <b>What this page does not claim.</b> It lists shipped work only. Education, employment history and language levels are not on this page; they are in my CV, which I can send on request. None of the three apps is on Google Play: they are distributed as signed APKs from this site.
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 style="font-size:clamp(1.2rem,3vw,1.6rem)">Hiring for an Android role?</h2>
+          <p class="muted" style="margin-top:.5rem;max-width:38rem">I am in Egypt (UTC+2) and looking for remote work, full-time or contract. Fastest way to reach me is WhatsApp.</p>
+        </div>
+        <div class="pf-actions" style="margin:0">
+          <a class="btn btn--primary" href="https://wa.me/201126204347" rel="nofollow noopener" target="_blank">WhatsApp 01126204347</a>
+          <a class="btn btn--ghost" href="index.html">All apps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <div>
+      <a class="brand brand--sm" href="index.html">
+        <img src="assets/icons/mark.svg" alt="" width="30" height="30">
+        <span class="brand__txt">تطبيقات كريم</span>
+      </a>
+      <p>Arabic Android apps, downloaded straight from this site. Every app has its own page with details and screenshots.</p>
+    </div>
+    <nav aria-label="Apps">
+      <span class="ftr__ttl">Apps</span>
+      <a href="apps/rafiq-almuslim.html">رفيق المسلم</a>
+      <a href="apps/karimsat.html">كريم سات</a>
+      <a href="apps/azbat-tabak.html">اظبط طبقك بإيدك</a>
+    </nav>
+    <nav aria-label="Site">
+      <span class="ftr__ttl">Site</span>
+      <a href="install.html">Install guide</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+  <div class="wrap ftr__bar">
+    <p>© 2026 كريم أحمد — all rights reserved.</p>
+    <p><a href="https://wa.me/201126204347" rel="nofollow noopener" target="_blank">WhatsApp 01126204347</a></p>
+    <p>Always free to download.</p>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>

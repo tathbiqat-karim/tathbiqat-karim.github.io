@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# بعد ما يبقى للموقع دومين، شيل علامة # من السطرين دول وحدّث اللينك:
+# Sitemap: https://example.com/sitemap.xml

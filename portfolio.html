@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Karim Ahmed — Android Developer | تطبيقات كريم</title>
-<meta name="description" content="Karim Ahmed, Android developer in Egypt. Three native Android apps built and shipped end to end: a Quran and prayer-times app, a football fixtures and satellite-frequency app, and a dish-alignment tool with no internet permission.">
+<title>Karim Ahmed — shipping, testing and releasing Android apps | تطبيقات كريم</title>
+<meta name="description" content="Karim Ahmed, Egypt. I ship Android apps: I decide what gets built, write the spec, test every build on my own phone, decide what ships and publish it. Three apps live from my own site. I do not write the code.">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="assets/icons/mark.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
@@ -14,6 +14,7 @@
   .pf-kicker{display:inline-block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:.7rem}
   .pf-hero{padding:clamp(2.2rem,5vw,3.8rem) 0 1rem}
   .pf-hero h1{font-size:clamp(1.75rem,4.1vw,2.55rem);letter-spacing:-.7px;max-width:26ch}
+  .pf-hero h1 em{font-style:normal;color:var(--brand)}
   .pf-hero .pf-sub{margin-top:1.1rem;color:var(--muted);font-size:clamp(1rem,2.2vw,1.14rem);max-width:44rem;line-height:1.75}
   .pf-hero .pf-meta{margin-top:1.3rem;display:flex;flex-wrap:wrap;gap:.45rem}
   .pf-app{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,3.4vw,2.8rem);align-items:start;padding:clamp(1.4rem,3vw,2rem);border:1px solid var(--line);border-radius:22px;background:linear-gradient(170deg,var(--card2),var(--card));box-shadow:var(--shadow)}
@@ -23,11 +24,11 @@
   .pf-app__head h2{font-size:clamp(1.2rem,3vw,1.5rem)}
   .pf-app__head p{color:var(--muted);font-size:.9rem;margin-top:.15rem}
   .pf-lede{color:#CFDAE4;font-size:1.02rem;line-height:1.8}
-  .pf-hard{margin-top:1.1rem;border-inline-start:3px solid var(--brand);padding-inline-start:1rem}
-  .pf-hard b{display:block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:.35rem;font-weight:800}
-  .pf-hard p{color:#CFDAE4;font-size:.97rem;line-height:1.8}
-  .pf-proof{margin-top:1rem;font-size:.92rem;color:var(--muted);line-height:1.7}
-  .pf-proof b{color:var(--txt);font-weight:700}
+  .pf-block{margin-top:1.1rem;border-inline-start:3px solid var(--brand);padding-inline-start:1rem}
+  .pf-block b{display:block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:.35rem;font-weight:800}
+  .pf-block p{color:#CFDAE4;font-size:.97rem;line-height:1.8}
+  .pf-block--alt{border-inline-start-color:var(--line2)}
+  .pf-block--alt b{color:var(--muted)}
   .pf-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}
   .pf-shots{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
   .pf-shots .shot{flex:none;padding:8px}
@@ -38,8 +39,11 @@
   .pf-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;padding:1.2rem;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.02)}
   .pf-facts b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
   .pf-facts span{display:block;color:var(--muted);font-size:.86rem;line-height:1.6;margin-top:.2rem}
+  .pf-steps{display:grid;gap:.55rem;counter-reset:s}
+  .pf-steps li{counter-increment:s;position:relative;padding:.85rem 1rem .85rem 3rem;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.022);color:#CFDAE4;font-size:.95rem;line-height:1.7}
+  .pf-steps li::before{content:counter(s);position:absolute;inset-inline-start:.9rem;top:.8rem;width:1.55rem;height:1.55rem;border-radius:50%;background:rgba(47,227,164,.14);color:var(--brand);font-weight:800;font-size:.85rem;display:grid;place-items:center}
   @media (max-width:900px){.pf-app{grid-template-columns:1fr}.pf-shots{order:-1}}
-  @media print{body{background:#fff;color:#111}.hdr,.ftr,.band{display:none}.pf-app{border-color:#ddd;box-shadow:none;background:#fff;break-inside:avoid}.pf-lede,.pf-hard p,.pf-proof{color:#222}}
+  @media print{body{background:#fff;color:#111}.hdr,.ftr,.band{display:none}.pf-app{border-color:#ddd;box-shadow:none;background:#fff;break-inside:avoid}.pf-lede,.pf-block p,.pf-steps li{color:#222}}
 </style>
 </head>
 <body>
@@ -52,8 +56,9 @@
       <span class="brand__txt">تطبيقات كريم</span>
     </a>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="#apps">Apps</a>
-      <a href="#skills">How it's built</a>
+      <a href="#apps">The apps</a>
+      <a href="#work">How I work</a>
+      <a href="#release">A release</a>
       <a href="#contact">Contact</a>
       <a href="index.html" lang="ar" dir="rtl">العربية</a>
     </nav>
@@ -67,18 +72,19 @@
 
   <section class="pf-hero">
     <div class="wrap">
-      <span class="pf-kicker">Android developer · Egypt · open to remote work</span>
-      <h1>I build native Android apps end to end, in Arabic, that work offline.</h1>
-      <p class="pf-sub">Three apps: a prayer-times and full-Quran app, a football fixtures and satellite-frequency app, and a dish-alignment tool that declares no internet permission at all. I design them, build them, sign them and publish them from my own site. No cross-platform framework, no backend, no analytics.</p>
+      <span class="pf-kicker">Shipping · testing · releasing Android apps · Egypt</span>
+      <h1>I ship Android apps. <em>I don't write the code.</em></h1>
+      <p class="pf-sub">Three apps: prayer times with a full Quran, football fixtures with satellite frequencies, and a dish-alignment tool that declares no internet permission. I decide what gets built, write the spec, install every build on my own phone, find what is broken, decide what ships, and publish it. The code is written by an AI build agent I direct.</p>
       <div class="pf-meta">
-        <span class="tag">Java on the Android SDK</span>
-        <span class="tag">Arabic RTL first</span>
-        <span class="tag">Offline-first</span>
-        <span class="tag">Signed APKs, self-published</span>
+        <span class="tag">Product and scope</span>
+        <span class="tag">On-device testing</span>
+        <span class="tag">Release and versioning</span>
+        <span class="tag">Arabic RTL products</span>
+        <span class="tag">User support</span>
       </div>
       <div class="pf-actions">
         <a class="btn btn--primary" href="#apps">See the apps</a>
-        <a class="btn btn--ghost" href="downloads/azbat-tabak.apk" download>Download a 526 KB APK</a>
+        <a class="btn btn--ghost" href="downloads/azbat-tabak.apk" download>Install one (526 KB)</a>
       </div>
     </div>
   </section>
@@ -86,10 +92,50 @@
   <section class="sec">
     <div class="wrap">
       <div class="pf-facts">
-        <div><b>3</b><span>Android apps designed and built by me</span></div>
-        <div><b>604</b><span>mushaf pages rendered from a bundled font</span></div>
-        <div><b>26</b><span>satellites whose look angles the app computes on the phone</span></div>
+        <div><b>3</b><span>Android apps I have shipped or built to a finished state</span></div>
+        <div><b>604</b><span>mushaf pages in the Quran app I ship</span></div>
+        <div><b>262</b><span>reciters, 38 adhan recordings, all tested by me on a phone</span></div>
         <div><b>0</b><span>servers, accounts or analytics in any of them</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec__head">
+        <div>
+          <h2>What I actually do</h2>
+          <p>The job is the decisions, the testing and the release. The typing is not.</p>
+        </div>
+      </div>
+      <ul class="feat">
+        <li>
+          <b>Decide the product</b>
+          <p>Which features go in and which come out. I cut a films tab from the football app after it made the app worse, and I chose the name رفيق المسلم from a list.</p>
+        </li>
+        <li>
+          <b>Write the spec</b>
+          <p>Screens, behaviour, and the cases that must not break: adhan when the app is closed, prayer times with no internet, a match whose channel is not announced yet.</p>
+        </li>
+        <li>
+          <b>Test every build on a phone</b>
+          <p>I install each build on my own phone before anyone else sees it. An ayah number printed outside its circle, audio that did not follow the page, a download link that expired: I found those, described them, and checked the fix.</p>
+        </li>
+        <li>
+          <b>Decide what ships</b>
+          <p>Nothing goes out until I say so. Two versions of the Quran app were finished and held back until I was satisfied with them.</p>
+        </li>
+        <li>
+          <b>Run the release</b>
+          <p>Version and checksum checked, file replaced, page updated, and the update installed over the old version without wiping bookmarks or settings.</p>
+        </li>
+        <li>
+          <b>Answer the users</b>
+          <p>Bug reports and questions come to my WhatsApp, and they turn into the next spec.</p>
+        </li>
+      </ul>
+      <div class="note">
+        <b>What I don't do.</b> I don't write the code, and I don't read it. An AI build agent writes it from my spec and my corrections. What I own is everything around it: what the app is, what it must never get wrong, what is broken, what ships, and the release itself. If a role needs someone to write Kotlin, that is not me.
       </div>
     </div>
   </section>
@@ -99,7 +145,7 @@
       <div class="sec__head">
         <div>
           <h2>The three apps</h2>
-          <p>What each one does, the part that was actually hard, and what it proves.</p>
+          <p>What each one is, what is inside it, and what my part was.</p>
         </div>
       </div>
 
@@ -109,21 +155,24 @@
           <div class="pf-app__head">
             <img src="assets/icons/rafiq-almuslim.png" alt="" width="56" height="56">
             <div>
-              <h2>رفيق المسلم — Rafiq al-Muslim</h2>
-              <p>Prayer times and the full Quran · released, v1.38 · 62.6 MB · <span class="mono">eg.adhan.quran</span></p>
+              <h2>Rafiq al-Muslim (رفيق المسلم)</h2>
+              <p>Prayer times and the full Quran · released v1.38 · 62.6 MB · <span class="mono">eg.adhan.quran</span></p>
             </div>
           </div>
           <p class="pf-lede">Prayer times, qibla and a complete Quran in one app: a 604-page mushaf with tafsir, i'rab and word meanings, 262 reciters, 38 adhan recordings, a home-screen widget, and adhan that still fires when the app is closed.</p>
-          <div class="pf-hard">
-            <b>The hard part</b>
-            <p>The mushaf is not a list of verses, it is a page renderer: 604 pages of Uthmani text laid out in the King Fahd Complex font, paged like the printed copy, with the ayah being recited highlighted as the audio plays and the page turning on its own. Around that sits what no screenshot shows: exact alarms and a foreground service so the adhan fires from a closed app, a boot receiver that rebuilds the schedule after a restart, a <span class="mono">RemoteViews</span> widget that redraws the next prayer, and tens of megabytes of bundled fonts and audio that has to install over the previous version without touching the user's bookmarks.</p>
+          <div class="pf-block">
+            <b>What's inside</b>
+            <p>The mushaf is a page renderer, not a list of verses: 604 pages of Uthmani text in the King Fahd Complex font, paged like the printed copy, with the ayah being recited highlighted as the audio plays and the page turning on its own. Exact alarms and a foreground service let the adhan fire from a closed app, a boot receiver rebuilds the schedule after a restart, and a widget redraws the next prayer. Prayer times are computed on the device, so they work with no internet. No account, no ads, no analytics.</p>
           </div>
-          <p class="pf-proof"><b>What it proves:</b> rendering a large bundled corpus on a phone, Android background execution (foreground services, exact alarms, boot receivers, app widgets), and audio state kept in step with the UI.</p>
+          <div class="pf-block pf-block--alt">
+            <b>My part</b>
+            <p>I chose the name and the look from a reference I sent, and several of the adhan recordings in the library are files I supplied myself. I rejected AI voices for the salawat reminder. I found the ayah number sitting outside its circle and the audio not following the page, and held the release until both were fixed. I wrote the dedication card that opens the app.</p>
+          </div>
           <div class="pf-actions">
             <a class="btn btn--ghost btn--sm" href="apps/rafiq-almuslim.html">App page (Arabic)</a>
-            <a class="btn btn--primary btn--sm" href="downloads/rafiq-almuslim-1.38.apk" download>Download APK</a>
+            <a class="btn btn--primary btn--sm" href="downloads/rafiq-almuslim-1.38.apk" download>Install it</a>
           </div>
-          <p class="pf-proof mono" style="margin-top:.7rem">md5 b1001fb0b58001e8ea0f03230567dd40</p>
+          <p class="pf-proof mono" style="margin-top:.7rem;font-size:.8rem;color:var(--muted)">md5 b1001fb0b58001e8ea0f03230567dd40</p>
         </div>
         <div class="pf-shots">
           <figure class="shot">
@@ -143,21 +192,24 @@
           <div class="pf-app__head">
             <img src="assets/icons/azbat-tabak.png" alt="" width="56" height="56">
             <div>
-              <h2>اظبط طبقك بإيدك — Azbat Tabak</h2>
-              <p>Satellite dish alignment · released, v1.0 · 526 KB · <span class="mono">com.karim.satfinder</span></p>
+              <h2>Azbat Tabak (اظبط طبقك بإيدك)</h2>
+              <p>Satellite dish alignment · released v1.0 · 526 KB · <span class="mono">com.karim.satfinder</span></p>
             </div>
           </div>
           <p class="pf-lede">Points a satellite dish without a technician: azimuth, elevation and LNB skew for 26 satellites, then a camera overlay that says which way to turn and by how many degrees.</p>
-          <div class="pf-hard">
-            <b>The hard part</b>
-            <p>Look-angle geometry done on the phone. From the GPS fix and a chosen satellite it computes azimuth, elevation, LNB skew and the slant distance to the bird (Nilesat 201 at 7°W came out at 38,117 km from a GPS fix in Egypt), draws the target as a ring over the camera preview, and turns the compass error into plain instructions: turn right 12°, tilt up 4°. A second screen plots the satellite's line of sight on the camera so a building in the way is visible before anyone climbs a ladder. There is a millimetre calculator for two or three LNBs on one dish. The manifest asks for location and camera, and declares no <span class="mono">INTERNET</span> permission at all: the whole app is 526 KB and cannot phone home.</p>
+          <div class="pf-block">
+            <b>What's inside</b>
+            <p>Look-angle geometry done on the phone: from the GPS fix and a chosen satellite it computes azimuth, elevation, LNB skew and the slant distance to the bird (Nilesat 201 at 7°W came out at 38,117 km from a fix in Egypt), draws the target as a ring over the camera preview, and turns the compass error into plain instructions. A second screen plots the satellite's line of sight over the camera so a building in the way is visible before anyone climbs a ladder. The manifest declares no <span class="mono">INTERNET</span> permission at all.</p>
           </div>
-          <p class="pf-proof"><b>What it proves:</b> camera2 and sensor work, real-time feedback over a live preview, on-device maths, and a hard constraint (zero network) held from the manifest to the last screen.</p>
+          <div class="pf-block pf-block--alt">
+            <b>My part</b>
+            <p>The flow is the part I cared about: it had to work for someone standing on a balcony who is not a technician. See the angle, open the camera, turn the dish until the dot sits in the middle of the ring, then tune the signal on the receiver. I tested each of the five screens on a phone before the build went out.</p>
+          </div>
           <div class="pf-actions">
             <a class="btn btn--ghost btn--sm" href="apps/azbat-tabak.html">App page (Arabic)</a>
-            <a class="btn btn--primary btn--sm" href="downloads/azbat-tabak.apk" download>Download APK</a>
+            <a class="btn btn--primary btn--sm" href="downloads/azbat-tabak.apk" download>Install it</a>
           </div>
-          <p class="pf-proof mono" style="margin-top:.7rem">md5 37af65b4186abf754a66724e943e8d84</p>
+          <p class="pf-proof mono" style="margin-top:.7rem;font-size:.8rem;color:var(--muted)">md5 37af65b4186abf754a66724e943e8d84</p>
         </div>
         <div class="pf-shots">
           <figure class="shot">
@@ -177,16 +229,19 @@
           <div class="pf-app__head">
             <img src="assets/icons/karimsat.svg" alt="" width="56" height="56">
             <div>
-              <h2>كريم سات — Karim Sat</h2>
-              <p>Football fixtures and satellite frequencies · built, no public APK yet</p>
+              <h2>Karim Sat (كريم سات)</h2>
+              <p>Football fixtures and satellite frequencies · built, not published yet</p>
             </div>
           </div>
           <p class="pf-lede">Fixtures, broadcasters and satellite frequencies in one app: every match from yesterday to the day after tomorrow with its channel and commentator, live scores, and a searchable table of 66 satellites and about 4,000 channels.</p>
-          <div class="pf-hard">
-            <b>The hard part</b>
-            <p>The data belongs to someone else. Fixtures and live scores are read from FilGoal; when that source fails the app switches to ESPN on its own, and when both fail it says it could not load the scores instead of showing an empty day. A channel or commentator that is not known yet is printed as «not announced» rather than guessed. Scores refresh every three minutes while the screen is open, and the frequency table ships inside the app with a last-updated date under each satellite.</p>
+          <div class="pf-block">
+            <b>What's inside</b>
+            <p>The data belongs to someone else: fixtures and live scores are read from FilGoal, and when that source fails the app switches to ESPN on its own. When both fail it says it could not load the scores instead of showing an empty day, and a channel that is not known yet is printed as «not announced» rather than guessed.</p>
           </div>
-          <p class="pf-proof"><b>What it proves:</b> working with a source you do not control — parsing, automatic fallback, and refusing to invent data when the source is missing. The public build is not out yet; the only build so far is a debug build.</p>
+          <div class="pf-block pf-block--alt">
+            <b>My part</b>
+            <p>I insisted on one source shown with silent fallback instead of a list of sources to pick from, and on the app saying it could not load scores rather than showing nothing. I removed the films tab. This one is not published: I decided it is not ready.</p>
+          </div>
           <div class="pf-actions">
             <a class="btn btn--ghost btn--sm" href="apps/karimsat.html">App page (Arabic)</a>
           </div>
@@ -202,43 +257,23 @@
     </div>
   </section>
 
-  <section class="sec" id="skills">
+  <section class="sec" id="release">
     <div class="wrap">
       <div class="sec__head">
         <div>
-          <h2>How it's built</h2>
-          <p>The choices are the same in all three apps.</p>
+          <h2>How a release goes out</h2>
+          <p>This is the part I run myself, every time.</p>
         </div>
       </div>
-      <ul class="feat">
-        <li>
-          <b>Java against the Android SDK</b>
-          <p>Both released APKs are a single <span class="mono">classes.dex</span> with no Kotlin runtime, no AndroidX and no third-party libraries. No Flutter, no React Native.</p>
-        </li>
-        <li>
-          <b>Arabic first, not translated later</b>
-          <p>Right-to-left layouts, Arabic numerals, and bundled fonts throughout, including the Uthmanic Hafs mushaf font.</p>
-        </li>
-        <li>
-          <b>Offline-first by default</b>
-          <p>Prayer times are computed on the device from the GPS fix. The mushaf, tafsir, i'rab, word meanings, adhan recordings and recitation audio are packed into the APK. No server, no account, no sync.</p>
-        </li>
-        <li>
-          <b>Platform, not just screens</b>
-          <p>Foreground services, exact alarms, boot receivers, app widgets, notification channels, and a battery-optimization exemption so a prayer alarm is not killed in the background.</p>
-        </li>
-        <li>
-          <b>Camera and sensors</b>
-          <p>camera2 preview with a compass overlay and sensor-driven guidance that stays readable while the phone moves.</p>
-        </li>
-        <li>
-          <b>Release engineering</b>
-          <p>I sign the APK, verify the version and MD5 inside the file before publishing, put the size and checksum next to every download, and keep updates installing over the previous version with user data intact.</p>
-        </li>
-      </ul>
-      <div class="note">
-        <b>What this page does not claim.</b> It lists shipped work only. Education, employment history and language levels are not on this page; they are in my CV, which I can send on request. None of the three apps is on Google Play: they are distributed as signed APKs from this site.
-      </div>
+      <ol class="pf-steps">
+        <li>A feature or a bug goes on the list, in the order I want it.</li>
+        <li>The build arrives and I install it on my own phone.</li>
+        <li>I go through the screens that matter, including the cases that must never break: adhan with the app closed, prayer times with no internet, an unknown channel.</li>
+        <li>I write down what is wrong in plain words, with a screenshot, and send it back.</li>
+        <li>I decide whether it ships. If it does not, it waits.</li>
+        <li>Version and MD5 are checked against the file, the old APK is replaced, and the app page is updated with the new size and checksum.</li>
+        <li>Users get an in-app card with what changed, and the update installs over the old version with their data intact.</li>
+      </ol>
     </div>
   </section>
 
@@ -246,13 +281,16 @@
     <div class="wrap">
       <div class="band">
         <div>
-          <h2 style="font-size:clamp(1.2rem,3vw,1.6rem)">Hiring for an Android role?</h2>
-          <p class="muted" style="margin-top:.5rem;max-width:38rem">I am in Egypt (UTC+2) and looking for remote work, full-time or contract. Fastest way to reach me is WhatsApp.</p>
+          <h2 style="font-size:clamp(1.2rem,3vw,1.6rem)">Looking for QA, release or product work on mobile?</h2>
+          <p class="muted" style="margin-top:.5rem;max-width:38rem">I am in Egypt (UTC+2) and looking for remote work. I test on a real device, I write a clear bug, and I can own a release from the spec to the published file. Fastest way to reach me is WhatsApp.</p>
         </div>
         <div class="pf-actions" style="margin:0">
           <a class="btn btn--primary" href="https://wa.me/201126204347" rel="nofollow noopener" target="_blank">WhatsApp 01126204347</a>
           <a class="btn btn--ghost" href="index.html">All apps</a>
         </div>
+      </div>
+      <div class="note">
+        <b>What this page does not claim.</b> I do not write code, and none of the three apps is on Google Play: they are distributed as signed APKs from this site. Education, employment history and language levels are in my CV, which I can send on request.
       </div>
     </div>
   </section>
